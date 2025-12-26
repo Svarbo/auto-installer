@@ -5,9 +5,9 @@
     "description": "Simple Wink plugins installation tool",
     "unity": "2022.3",
     "dependencies": {
-        "com.agava.smsauthwebapi": "1.0.0",
-        "com.agava.smsauthvps": "1.4.0",
-        "com.agava.adsappview": "1.0.0"
+        "com.agava.smsauthwebapi": "https://github.com/doCent90/com.agava.smsauthwebapi.git",
+        "com.agava.smsauthvps": "https://github.com/doCent90/com.agava.smsauthvps.git#1.4.0",
+        "com.agava.adsappview": "https://github.com/doCent90/com.agava.adsappview.git#1.0.0"
     },
     "keywords": [ "plugin", "tools" ],
     "author": {
