@@ -1,0 +1,17 @@
+{
+    "name": "com.kin-dza-dza.wink-plugins-installer",
+    "version": "1.0.0",
+    "displayName": "Wink plugins installer",
+    "description": "Simple Wink plugins installation tool",
+    "unity": "2022.3",
+    "dependencies": {
+        "com.agava.smsauthwebapi": "1.0.0",
+        "com.agava.smsauthvps": "1.4.0",
+        "com.agava.adsappview": "1.0.0"
+    },
+    "keywords": [ "plugin", "tools" ],
+    "author": {
+        "name": "Kin-Dza-Dza Games",
+        "email": "svarob@mail.ru"
+    }
+}
